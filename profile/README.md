@@ -86,7 +86,7 @@ flowchart LR
 | **Audio & 3D**<br/>音频与三维创作 | `audio-3d` | Expressive TTS voice studios, BGM composition, audio-to-MIDI transcription, single-image 3D mesh, WebGL 3D campus tours, podcasts | `hybrid`, `local_bridge` |
 | **Developer & RPA**<br/>开发与自动化 | `developer-rpa` | Vision-driven GUI RPA automation, screenshot-to-code frontend generation, multi-agent simulation sandboxes | `local_bridge`, `cloud_mcp`, `hybrid` |
 
-Explore all **31 vetted open plugins** in [`superai-fan/superai-plugin-registry`](https://github.com/superai-fan/superai-plugin-registry).
+Explore all **55 vetted open plugins across 23 official categories** in [`superai-fan/superai-plugin-registry`](https://github.com/superai-fan/superai-plugin-registry).
 
 ---
 
