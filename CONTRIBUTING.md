@@ -8,10 +8,10 @@ Welcome! We are excited to build an open, local-first, zero-trust AI plugin ecos
 
 ## Ways to Contribute / 参与方式
 
-1. **Publish a Plugin / 提交插件**: Add your open-source `SuperAI`, `MCP`, `SKILL.md`, or `DSH-Compatible` plugin to [`superai-plugin-registry`](https://github.com/superai-fan/superai-plugin-registry).
+1. **Publish a Plugin / 提交插件**: Add your open-source `SuperAI HARNESS`, `MCP`, or `SKILL.md` plugin to [`superai-plugin-registry`](https://github.com/superai-fan/superai-plugin-registry).
 2. **Improve Intent Routing & Tooling / 改进路由与校验工具**: Enhance schema validation, zero-trust scanners, or bilingual intent matching in `scripts/validate_registry.py`.
 3. **Documentation & Examples / 文档与示例**: Improve guides, manifest examples, and bilingual (English + 中文) clarity.
-4. **Community Discussions / 参与讨论**: Share ideas and RFCs in [GitHub Discussions](https://github.com/orgs/superai-fan/discussions).
+4. **Community Feedback / 参与交流**: Share ideas, bug reports, and RFCs in [`superai-fan/superai-desktop/issues`](https://github.com/superai-fan/superai-desktop/issues).
 
 ---
 
