@@ -7,9 +7,9 @@
 
 # SuperAI Open-Source Community / SuperAI 开源社区
 
-**Open AI Plugin Ecosystem · 1,916 Zero-Trust Verified Plugins · 420 Tier-H Heavy Industry Plugins · 6 Local-First Desktop Workstations**
+**Open AI Plugin Ecosystem · 1,916 Zero-Trust Verified Plugins · 420-Industry Cloud Aggregation Engine · 6 Local-First Desktop Workstations**
 
-**开放式 AI 插件生态 · 1,916 款零信任认证生态插件 · 42 大行业 420 门 Tier-H 重型行业插件 · 六大本地优先桌面工作站**
+**开放式 AI 插件生态 · 1,916 款零信任认证生态插件 · 420 行业聚合云引擎 · 六大本地优先桌面工作站**
 
 [![Copyright: Super Ai](https://img.shields.io/badge/Copyright-Super%20Ai%20(%E6%B2%B3%E5%8D%97%E7%9C%81%E6%96%B0%E5%B9%B8%E6%96%87%E5%8C%96%E7%A7%91%E6%8A%80)-000000.svg?style=flat-square)](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md)
 [![Tier-H 420: Non-Commercial](https://img.shields.io/badge/Tier--H%20420-STRICTLY%20NON--COMMERCIAL-b91c1c.svg?style=flat-square)](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md#tier-h-overview)
@@ -26,25 +26,25 @@
 ## Official Copyright & Dual-Tier Commercial Licensing Notice / 官方版权与分层商业授权公告
 
 > **版权所有方 / Copyright Holder**：**Super Ai（河南省新幸文化科技有限公司 / Henan Xinxing Culture Technology Co., Ltd.）**  
-> **完整法定条款与 420 门重炮完整明细**：[`COPYRIGHT_AND_LICENSING.md`](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md)（点击查阅中英双语全文及逐仓明细表）
+> **完整法定条款与 420 行业聚合云引擎完整明细**：[`COPYRIGHT_AND_LICENSING.md`](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md)（点击查阅中英双语全文及逐仓明细表）
 
 为鼓励个人开发者学习与研究，同时严厉打击未经授权的商业倒卖、去标换皮、云端中转套壳及恶意白嫖行为，SuperAI 官方开源社区实行**严格的两级分层版权授权制度**：
 
 | 授权分层 / Tier | 适用范围 / Covered Plugins | 个人非商业使用 | 商业用途 / 托管 / 分发 | 唯一合规商用通道 |
 | :--- | :--- | :---: | :---: | :--- |
-| **第一类：Tier-H 重炮矩阵**<br/>*STRICTLY NON-COMMERCIAL* | **42 大行业 · `420` 门重型行业插件**<br/>（`superai-plugins-01` 至 `42`，下方附全名录） | 仅限自然人个人学习、研究与本地自用 | **严禁任何商用**<br/>严禁企业使用 / API·SaaS 托管 / 换皮倒卖 / 培训售卖 | 仅限 [`superai.sd.cn/platform`](https://superai.sd.cn/platform) 正版云端通道或签署企业专属授权 |
+| **第一类：420 行业聚合云引擎**<br/>*STRICTLY NON-COMMERCIAL* | **420 行业聚合云引擎（42 大行业 · `420` 门核心模块）**<br/>（`superai-plugins-01` 至 `42`，下方附全名录） | 仅限自然人个人学习、研究与本地自用 | **严禁任何商用**<br/>严禁企业使用 / API·SaaS 托管 / 换皮倒卖 / 培训售卖 | 仅限 [`superai.sd.cn/platform`](https://superai.sd.cn/platform) 正版云端通道或签署企业专属授权 |
 | **第二类：官方与社区生态插件**<br/>*COMMERCIAL LICENSE REQUIRED* | **精选 `40` 门 + 原生核心 `8` 门 + 其余全部生态插件**<br/>（含 `1,916` 注册中心与全部社区扩展插件） | 免费（须保留完整 SuperAI 版权与署名） | **须事先获取书面商业授权**<br/>未获证书前严禁商用、集成、OEM 或付费分发 | 发函至 [`founder@superai.fan`](mailto:founder@superai.fan) 申请正式书面《商业授权许可证书》 |
 
 - **侵权自动终止与法律管辖**：任何违约/侵权行为一经发生，全部许可**自动即时终止**；**河南省新幸文化科技有限公司**保留 DMCA / 平台版权下架投诉、律师函警告、民事侵权诉讼及全额维权费用追偿权，争议由**中国河南省南阳市宛城区人民法院**专属管辖。
 - **官方联系通道**：开源社区交流 / 开发者反馈 [`contact@superai.fan`](mailto:contact@superai.fan) ｜ 企业商业授权 / 商务合规 / 侵权举报 [`founder@superai.fan`](mailto:founder@superai.fan) ｜ 正版云端商业调用 [`https://superai.sd.cn/platform`](https://superai.sd.cn/platform)
 
-> **English Summary**: All official plugins under `superai-fan` are copyrighted by **Super Ai (Henan Xinxing Culture Technology Co., Ltd.)**. (1) The **420 Tier-H heavy industry plugins across 42 repos** are **STRICTLY NON-COMMERCIAL / PERSONAL USE ONLY** — commercial access is permitted solely via [`https://superai.sd.cn/platform`](https://superai.sd.cn/platform) or a written enterprise license. (2) **All other official & community ecosystem plugins** (including the 40 Curated Flagship and 8 Native Core plugins) require a **prior written commercial license** via [`founder@superai.fan`](mailto:founder@superai.fan). Any breach automatically terminates all rights; disputes fall under the exclusive jurisdiction of the People's Court of Wancheng District, Nanyang, Henan, P.R. China. Full text: [`COPYRIGHT_AND_LICENSING.md`](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md).
+> **English Summary**: All official plugins under `superai-fan` are copyrighted by **Super Ai (Henan Xinxing Culture Technology Co., Ltd.)**. (1) The **420-Industry Cloud Aggregation Engine (420 modules across 42 repos)** are **STRICTLY NON-COMMERCIAL / PERSONAL USE ONLY** — commercial access is permitted solely via [`https://superai.sd.cn/platform`](https://superai.sd.cn/platform) or a written enterprise license. (2) **All other official & community ecosystem plugins** (including the 40 Curated Flagship and 8 Native Core plugins) require a **prior written commercial license** via [`founder@superai.fan`](mailto:founder@superai.fan). Any breach automatically terminates all rights; disputes fall under the exclusive jurisdiction of the People's Court of Wancheng District, Nanyang, Henan, P.R. China. Full text: [`COPYRIGHT_AND_LICENSING.md`](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md).
 
 ---
 
-## 42 大行业 · 420 门重型行业插件禁商用总览 / Tier-H 420 Heavy Plugins (Strictly Non-Commercial)
+## 420 行业聚合云引擎禁商用总览 / 420-Industry Cloud Aggregation Engine (Strictly Non-Commercial)
 
-以下 **`42` 个独立仓库 × `10` 门 = `420` 门 Tier-H 重型行业插件**（`cpu_heavy`: `390`，`gpu_cuda_heavy`: `30`）经本地源码清单 100% 校验无误，**严禁任何商业使用，仅供自然人个人非商业学习与本地自用**。如需查看完整单页明细表请前往 [`COPYRIGHT_AND_LICENSING.md`](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md#tier-h-overview)。
+以下 **420 行业聚合云引擎**（`42` 个独立仓库 × `10` 门 = `420` 门核心模块，`cpu_heavy`: `390`，`gpu_cuda_heavy`: `30`）经本地源码清单 100% 校验无误，**严禁任何商业使用，仅供自然人个人非商业学习与本地自用**。如需查看完整单页明细表请前往 [`COPYRIGHT_AND_LICENSING.md`](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md#tier-h-overview)。
 
 | 编号 | 独立仓库名（点击直达明细） | 行业中文名 | Industry (EN) | 分组 | Tier-H | 授权红线 |
 | :---: | :--- | :--- | :--- | :---: | :---: | :---: |
@@ -93,7 +93,7 @@
 | **合计** | **`42` 个独立行业仓库** | **42 大行业** | **42 Verticals** | **全覆盖** | **`420`** | **严禁商用** |
 
 <details>
-<summary><strong>点击展开全部 42 仓 · 420 门 Tier-H 重型行业插件完整名录（严禁商用） / Expand Full 420 Heavy Plugin Roster</strong></summary>
+<summary><strong>点击展开 420 行业聚合云引擎（42 仓 · 420 门模块）完整名录（严禁商用） / Expand Full 420-Industry Cloud Aggregation Engine Roster</strong></summary>
 
 <details>
 <summary><strong>01. <code>superai-plugins-01-security-permissions</code> — 安全与权限 / Security & Permissions（10 门 · 严禁商用）</strong></summary>
@@ -881,15 +881,15 @@
 
 ## Vision & Ecosystem Scale / 生态愿景与规模
 
-**English**: **SuperAI** pairs six local-first AI desktop workstations with an open, zero-trust audited ecosystem of **`1,916` verified plugins** across all **23 official categories** plus **`420` Tier-H heavy industry plugins** across **42 independent vertical repositories**. Instead of bloating agent context windows with hundreds of static tools, SuperAI discovers and routes the exact plugin needed on demand—unifying **SuperAI**, **MCP (Model Context Protocol)**, and **`SKILL.md`** playbooks under our strict [Dual-Tier Commercial Licensing Policy](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md).
+**English**: **SuperAI** pairs six local-first AI desktop workstations with an open, zero-trust audited ecosystem of **`1,916` verified plugins** across all **23 official categories** plus the **420-Industry Cloud Aggregation Engine** (`420` modules across **42 independent vertical repositories**). Instead of bloating agent context windows with hundreds of static tools, SuperAI discovers and routes the exact plugin needed on demand—unifying **SuperAI**, **MCP (Model Context Protocol)**, and **`SKILL.md`** playbooks under our strict [Dual-Tier Commercial Licensing Policy](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md).
 
-**中文**：**SuperAI 开源社区**将六大本地优先 AI 桌面工作站与 **`1,916` 款零信任认证生态插件**及 **`42` 大行业 · `420` 门 Tier-H 重型行业插件**连接在一起。通过两步式动态工具发现与按需路由机制，统一兼容 **SuperAI**、**MCP** 与 **`SKILL.md`** 技能规范，在最小权限沙盒中安全释放生产级 AI 能力。所有插件均受 **Super Ai（河南省新幸文化科技有限公司）**[严格分层商业授权总则](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md)保护。
+**中文**：**SuperAI 开源社区**将六大本地优先 AI 桌面工作站与 **`1,916` 款零信任认证生态插件**及 **420 行业聚合云引擎（`42` 大行业 · `420` 门）**连接在一起。通过两步式动态工具发现与按需路由机制，统一兼容 **SuperAI**、**MCP** 与 **`SKILL.md`** 技能规范，在最小权限沙盒中安全释放生产级 AI 能力。所有插件均受 **Super Ai（河南省新幸文化科技有限公司）**[严格分层商业授权总则](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md)保护。
 
 ### Ecosystem Breakdown / 生态插件构成
 
 | Tier / 层级 | Repository / 仓库入口 | Count / 数量 | License Tier / 授权层级 | Highlights / 核心定位 |
 | :--- | :--- | :---: | :---: | :--- |
-| **42-Industry Tier-H Heavy Matrix** | `superai-plugins-01` .. `42`（[总览](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md#tier-h-overview)） | **`420`** | **严禁商用** | 42 大垂直行业重型工程插件，仅限个人非商业学习与本地自用 |
+| **420-Industry Cloud Aggregation Engine** | `superai-plugins-01` .. `42`（[总览](https://github.com/superai-fan/.github/blob/main/COPYRIGHT_AND_LICENSING.md#tier-h-overview)） | **`420`** | **严禁商用** | 420 行业聚合云引擎（42 大行业），仅限个人非商业学习与本地自用 |
 | **Desktop Portal & Plugin SDK** | [`superai-fan/superai-desktop`](https://github.com/superai-fan/superai-desktop) | **6 Clients** | 详见授权声明 | Official portal for **HARNESS / CODE / LOCAL / DOCS / AGENT / STUDIO** + Plugin SDK |
 | **Standalone AI Workstations** | [`superai-fan/superai-plugin-registry`](https://github.com/superai-fan/superai-plugin-registry) | **`55`** | **商用须授权** | Full-stack web/bridge apps (`SuperAI-CUT`, `ClipForge`, `Matrix Global`, `Exam Studio`, etc.) |
 | **Flagship Curated Collection** | [`superai-fan/superai-flagship-plugins`](https://github.com/superai-fan/superai-flagship-plugins) | **`40`** | **商用须授权** | 37,600+ LOC deep clean-room flagship plugins (`390/390` automated tests passing) |
