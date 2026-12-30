@@ -1,3 +1,7 @@
+> **生态喜讯 | Ecosystem Milestone**  
+> **SuperAI HARNESS 正式入选 Cartesia Startups 创业支持计划（Cartesia Startups Grant Recipient）** — 由斯坦福 AI 团队创立的硅谷超低延迟实时语音 AI 领军平台，将为 SuperAI 端云协同工作台提供全球化实时语音生态与技术支持。  
+> *SuperAI HARNESS has been selected as a **Cartesia Startups Grant Recipient**, backed by Silicon Valley's ultra-low-latency real-time voice AI platform founded by Stanford AI researchers.*
+
 <div align="center">
 
 # SuperAI Open-Source Community / SuperAI 开源社区
